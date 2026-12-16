@@ -1,4 +1,4 @@
-# Olá, eu sou a Indira! 👋
+# Olá, me chamo Indira! 👋
 
 👩‍💻 Desenvolvedora Frontend | 🎨 Artista Digital | 27 anos
 🚀 Transformando ideias em interfaces bonitas, acessíveis e funcionais
@@ -38,7 +38,7 @@ Nas horas vagas, crio ilustrações e artes digitais. Você pode ver meus trabal
 
 - 💼 LinkedIn: [https://www.linkedin.com/in/indira-medeiros-28ba672a4/](https://www.linkedin.com/in/indira-medeiros-28ba672a4/)
 - 📧 E-mail: mdrsdira@gmail.com
-- 🌐 Portfólio: [https://mdrsdira.github.io/MeuPortfolio/]https://mdrsdira.github.io/MeuPortfolio/)
+- 🌐 Portfólio: [https://mdrsdira.github.io/MeuPortfolio/](https://mdrsdira.github.io/MeuPortfolio/)
 
 ---
 
