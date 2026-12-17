@@ -1,6 +1,6 @@
 # Olá, me chamo Indira! 👋
 
-👩‍💻 Desenvolvedora Frontend | 🎨 Artista Digital | 27 anos <br>
+👩‍💻 Desenvolvedora Frontend | 🎨 Artista Digital | 27 anos | Ela/dela <br>
 🚀 Transformando ideias em interfaces bonitas, acessíveis e funcionais <br>
 🔎 **Em busca de uma oportunidade como Desenvolvedora Frontend**
 
